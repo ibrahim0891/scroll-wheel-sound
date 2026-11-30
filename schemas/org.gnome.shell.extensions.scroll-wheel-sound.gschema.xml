@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.scroll-wheel-sound" path="/org/gnome/shell/extensions/scroll-wheel-sound/">
+    <key name="enabled" type="b">
+      <default>true</default>
+      <summary>Enable scroll wheel sound</summary>
+      <description>Play tactile sound effects when scrolling.</description>
+    </key>
+
+    <key name="show-indicator" type="b">
+      <default>false</default>
+      <summary>Show top panel icon</summary>
+      <description>Show a mute/unmute indicator icon in the GNOME top bar (hidden by default).</description>
+    </key>
+
+    <key name="sound-profile" type="s">
+      <default>'natural-ratchet'</default>
+      <summary>Scroll sound profile</summary>
+      <description>Scroll sound preset: natural-ratchet, silk-scroll, auxin-ratchet, soft-tick, or wood-tap.</description>
+    </key>
+
+    <key name="volume" type="d">
+      <default>0.65</default>
+      <range min="0.05" max="1.5"/>
+      <summary>Scroll volume</summary>
+      <description>Volume multiplier for scroll tick sounds.</description>
+    </key>
+
+    <key name="speed-reactive" type="b">
+      <default>true</default>
+      <summary>Speed-reactive volume</summary>
+      <description>Subtly increase tick amplitude during faster scrolling.</description>
+    </key>
+
+    <key name="pitch-variation" type="b">
+      <default>true</default>
+      <summary>Organic pitch variation</summary>
+      <description>Apply slight per-tick pitch/tone randomization so scrolling sounds natural.</description>
+    </key>
+
+    <key name="cooldown-ms" type="i">
+      <default>45</default>
+      <range min="10" max="250"/>
+      <summary>Minimum interval between ticks (ms)</summary>
+      <description>Cooldown in milliseconds between consecutive scroll tick sounds.</description>
+    </key>
+
+    <key name="smooth-threshold" type="d">
+      <default>0.75</default>
+      <range min="0.1" max="5.0"/>
+      <summary>Smooth scroll threshold</summary>
+      <description>Accumulated scroll delta required before firing a tick.</description>
+    </key>
+
+    <key name="scroll-source" type="s">
+      <default>'all'</default>
+      <summary>Scroll device filter</summary>
+      <description>Which scroll input sources trigger sounds: all, wheel, or touchpad.</description>
+    </key>
+
+    <key name="click-sound" type="b">
+      <default>true</default>
+      <summary>Mouse click sound</summary>
+      <description>Play subtle natural click sounds on mouse button press and release.</description>
+    </key>
+
+    <key name="click-profile" type="s">
+      <default>'soft-pebble'</default>
+      <summary>Click sound profile</summary>
+      <description>Mouse click sound preset: soft-pebble, quiet-tactile, or auxin-switch.</description>
+    </key>
+
+    <key name="click-volume" type="d">
+      <default>0.55</default>
+      <range min="0.05" max="1.5"/>
+      <summary>Click volume</summary>
+      <description>Volume multiplier for mouse click sounds.</description>
+    </key>
+
+    <key name="click-release" type="b">
+      <default>true</default>
+      <summary>Play release sound</summary>
+      <description>Play a softer secondary sound when releasing a mouse button.</description>
+    </key>
+  </schema>
+</schemalist>
