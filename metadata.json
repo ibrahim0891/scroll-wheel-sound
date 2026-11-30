@@ -1,0 +1,14 @@
+{
+  "uuid": "scroll-wheel-sound@ibrahim",
+  "name": "Scroll Wheel Sound",
+  "description": "Reads global mouse wheel and smooth scroll events and plays a subtle, speed-reactive tactile ratchet sound (inspired by auxinlab.com/work).",
+  "version": 1,
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.scroll-wheel-sound"
+}
